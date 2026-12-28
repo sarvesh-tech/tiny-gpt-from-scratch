@@ -30,7 +30,7 @@ python scaffold.py
 - [ ] **18.** elementwise_multiply
 - [ ] **19.** scalar_broadcast_add
 - [ ] **20.** vector_matrix_broadcast_add
-- [ ] **21.** array_exp
+- [x] **21.** array_exp
 - [ ] **22.** array_log
 - [ ] **23.** sum_all
 - [ ] **24.** sum_axis0
