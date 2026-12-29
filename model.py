@@ -131,8 +131,13 @@ def sum_all(arr):
 # Step 25 - sum_axis1 (not yet solved)
 # TODO: implement
 
-# Step 26 - max_along_axis (not yet solved)
-# TODO: implement
+# Step 26 - max_along_axis
+import numpy as np
+
+def max_along_axis(arr, axis):
+    """Return the maximum of arr along the given axis, with that axis removed."""
+    # TODO: compute the maximum value of arr along the given axis
+    return np.max(arr, axis=axis)
 
 # Step 27 - matmul (not yet solved)
 # TODO: implement
@@ -151,8 +156,14 @@ def naive_softmax_1d(logits):
     # TODO: exponentiate the logits, then divide by their total sum
     return array_exp(logits) / sum_all(array_exp(logits))
 
-# Step 31 - softmax_overflow_demo (not yet solved)
-# TODO: implement
+# Step 31 - softmax_overflow_demo
+def softmax_overflow_demo(large_value):
+    """Show that naive exp overflows on a large logit.
+
+    Return {'naive_exp': float, 'overflowed': bool}.
+    """
+    # TODO: exponentiate large_value via array_exp and report whether it is inf.
+    array_exp(large_value) / sum_all(array_exp(large_value))
 
 # Step 32 - stable_softmax_1d (not yet solved)
 # TODO: implement

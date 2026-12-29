@@ -35,12 +35,12 @@ python scaffold.py
 - [x] **23.** sum_all
 - [ ] **24.** sum_axis0
 - [ ] **25.** sum_axis1
-- [ ] **26.** max_along_axis
+- [x] **26.** max_along_axis
 - [ ] **27.** matmul
 - [ ] **28.** transpose_matrix
 - [ ] **29.** sum_keepdims
 - [x] **30.** naive_softmax_1d
-- [ ] **31.** softmax_overflow_demo
+- [x] **31.** softmax_overflow_demo
 - [ ] **32.** stable_softmax_1d
 - [ ] **33.** stable_softmax_2d_rowwise
 - [ ] **34.** read_text_file
