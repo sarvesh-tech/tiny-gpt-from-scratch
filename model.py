@@ -165,8 +165,14 @@ def softmax_overflow_demo(large_value):
     # TODO: exponentiate large_value via array_exp and report whether it is inf.
     array_exp(large_value) / sum_all(array_exp(large_value))
 
-# Step 32 - stable_softmax_1d (not yet solved)
-# TODO: implement
+# Step 32 - stable_softmax_1d
+import numpy as np
+
+def stable_softmax_1d(logits):
+    """Numerically stable softmax over a 1D logits vector."""
+    # TODO: subtract the max before exponentiating, then normalize.
+    logits = logits - max_along_axis(logits, 0)
+    return array_exp(logits) / sum_all(array_exp(logits))
 
 # Step 33 - stable_softmax_2d_rowwise (not yet solved)
 # TODO: implement
